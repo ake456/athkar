@@ -1,0 +1,22 @@
+.header {
+    background-color: gray;
+    position: relative;
+    top: -20px;
+}
+.s {
+    position: relative;
+    top: -20px;
+}
+.الأذكار {
+    font-size: 50px;
+    position: relative;
+    top: -20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+body {
+    background-color: white;
+}
